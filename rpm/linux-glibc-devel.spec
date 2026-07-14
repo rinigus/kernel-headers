@@ -28,7 +28,7 @@ Obsoletes: kernel-headers < %{kversion}
 
 Source0: %{name}-%{version}.tar.xz
 
-BuildRequires:  findutils,  make >= 3.78, diffutils, gawk
+BuildRequires:  findutils,  make >= 3.78, diffutils, gawk, rsync
 
 %description
 The linux-glibc-devel package contains the header files that describe
